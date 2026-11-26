@@ -1,19 +1,19 @@
 /* ================= HERO ================= */
 .hero{min-height:100svh;display:grid;align-items:center;padding-top:calc(var(--nav-h) + 2rem);overflow:hidden;isolation:isolate;text-align:center}
-.hero-fondo{position:absolute;inset:-4%;z-index:-2;background:var(--medianoche);will-change:transform;animation:kb 40s ease-in-out infinite alternate}
+.hero-fondo{position:absolute;inset:-4%;z-index:-2;background:var(--medianoche);}
 .hero-fondo picture{display:block;width:100%;height:100%}
 .hero-fondo img{width:100%;height:100%}
 .hero-fondo img{object-fit:cover;object-position:center 30%}
 .hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(11,15,26,.72) 0%,rgba(11,15,26,.55) 40%,var(--medianoche) 100%)}
 @keyframes kb{from{transform:scale(1)}to{transform:scale(1.08) translate(-1%,1%)}}
 .hero h1{font-size:clamp(3.4rem,13vw,9.5rem);line-height:.9;margin:0 0 .25em;color:#fff6e2;letter-spacing:.05em;
-  text-shadow:0 0 .12em #fff2cf,0 0 .35em var(--ambar),0 0 .9em var(--ambar),0 0 1.8em rgba(194,64,46,.65);animation:parpadeo 7s infinite}
+  text-shadow:0 0 .1em #fff2cf,0 0 .3em var(--ambar),0 0 .6em rgba(232,163,61,.7)}
 .hero h1 small{display:block;font-size:.34em;letter-spacing:.32em;color:var(--ambar-claro);text-shadow:var(--brillo);margin-bottom:.3em}
 @keyframes parpadeo{0%,18%,22%,62%,64%,100%{opacity:1}20%,63%{opacity:.82}}
 .hero .sub{font-size:clamp(1.15rem,3vw,1.6rem);font-style:italic;color:var(--hueso);margin-bottom:2rem}
 .hero .acciones{display:flex;flex-wrap:wrap;gap:.9rem;justify-content:center}
 .scroll-ind{position:absolute;left:50%;bottom:1.4rem;transform:translateX(-50%);font-family:var(--f-mono);font-size:.72rem;letter-spacing:.25em;text-transform:uppercase;color:var(--hueso-2);text-decoration:none;display:grid;justify-items:center;gap:.4rem}
-.scroll-ind::after{content:"";width:1px;height:2.2rem;background:linear-gradient(var(--ambar),transparent);animation:bajar 2s infinite}
+.scroll-ind::after{content:"";width:1px;height:2.2rem;background:linear-gradient(var(--ambar),transparent);animation:bajar 2s 3}
 @keyframes bajar{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
 @media (prefers-reduced-motion:reduce){.hero-fondo,.hero h1,.scroll-ind::after{animation:none}}
 

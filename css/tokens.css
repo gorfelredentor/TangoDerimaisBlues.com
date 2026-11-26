@@ -23,6 +23,6 @@
   --gutter:clamp(1rem,4vw,2.5rem);
   --max:72rem;
   --radio:.5rem;
-  --brillo:0 0 .5rem rgba(232,163,61,.55),0 0 1.6rem rgba(232,163,61,.35);
+  --brillo:0 0 .7rem rgba(232,163,61,.5);
   --nav-h:3.5rem;
 }
