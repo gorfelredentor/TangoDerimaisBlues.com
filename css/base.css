@@ -2,8 +2,7 @@
 html{scroll-behavior:smooth;scroll-padding-top:calc(var(--nav-h) + 1rem);-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--medianoche);color:var(--hueso);font:400 1.0625rem/1.7 var(--f-texto);min-height:100vh;overflow-x:hidden;position:relative}
 /* grano de película + viñeta, livianos (SVG inline) */
-body::before{content:"";position:fixed;inset:0;z-index:100;pointer-events:none;opacity:.07;mix-blend-mode:screen;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+body::before{content:"";position:fixed;inset:0;z-index:100;pointer-events:none;background:url("../assets/img/grain.png") repeat;opacity:.55}
 body::after{content:"";position:fixed;inset:0;z-index:99;pointer-events:none;background:radial-gradient(ellipse at center,transparent 55%,rgba(0,0,0,.45) 100%)}
 img,picture,svg{max-width:100%;height:auto;display:block}
 a{color:var(--ambar-claro);text-underline-offset:.2em;text-decoration-thickness:1px}

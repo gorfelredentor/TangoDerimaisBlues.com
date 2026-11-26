@@ -1,5 +1,5 @@
 /* ---- navegación fija ---- */
-.nav{position:fixed;inset:0 0 auto 0;z-index:200;height:var(--nav-h);display:flex;align-items:center;background:linear-gradient(180deg,rgba(11,15,26,.95),rgba(11,15,26,.78));backdrop-filter:blur(8px);border-bottom:1px solid var(--linea)}
+.nav{position:fixed;inset:0 0 auto 0;z-index:200;height:var(--nav-h);display:flex;align-items:center;background:rgba(11,15,26,.96);border-bottom:1px solid var(--linea)}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem}
 .logo{font-family:var(--f-display);font-size:1.5rem;letter-spacing:.08em;color:var(--ambar);text-decoration:none;text-shadow:var(--brillo);white-space:nowrap}
 .nav ul{list-style:none;display:flex;gap:1.2rem;margin:0;padding:0}
@@ -27,7 +27,7 @@ input.busca{background:var(--indigo-2);border:1px solid var(--linea);color:var(-
 input.busca::placeholder{color:var(--hueso-2)}
 /* ---- diálogos (modal de video, lightbox) ---- */
 dialog{border:1px solid var(--tweed);background:var(--medianoche);color:var(--hueso);padding:0;max-width:min(96vw,70rem);width:100%;border-radius:var(--radio);box-shadow:0 20px 80px rgba(0,0,0,.7)}
-dialog::backdrop{background:rgba(5,7,13,.88);backdrop-filter:blur(3px)}
+dialog::backdrop{background:rgba(5,7,13,.9)}
 .dlg-head{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.8rem 1rem;border-bottom:1px solid var(--linea)}
 .dlg-head h3{margin:0;font-size:1.3rem;color:var(--hueso)}
 .cerrar{background:none;border:1px solid var(--linea);color:var(--hueso);border-radius:999px;padding:.35rem .9rem;font-family:var(--f-mono);font-size:.8rem}
