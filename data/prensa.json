@@ -1,0 +1,284 @@
+{
+ "notas": [
+  {
+   "fecha": "2010-04-16",
+   "medio": "La Nueva (Bahía Blanca), sección Sociedad",
+   "titulo": "Con el apodo nomás del tango",
+   "autor": "Redacción de La Nueva",
+   "url": "https://www.lanueva.com/nota/2010-4-16-9-0-0-con-el-apodo-nomas-del-tango"
+  },
+  {
+   "fecha": "2012-08-30",
+   "medio": "Prensa Gobierno de Mendoza",
+   "titulo": "Luis Robinson y Blues Combo se presentan esta noche en el Independencia",
+   "autor": "sin autor indicado",
+   "url": "https://www.mendoza.gov.ar/prensa/luis-robinson-y-blues-combo-se-presentan-esta-noche-en-el-independencia/"
+  },
+  {
+   "fecha": "2012-11-08",
+   "medio": "Sitio Andino (MuchoShow, Música)",
+   "titulo": "Blues Combo: celebración y espíritu \"setentista\"",
+   "autor": "Eugenia Cano",
+   "url": "https://www.sitioandino.com.ar/n/57910-blues-combo-celebracion-y-espiritu-setentista"
+  },
+  {
+   "fecha": "2012-11-09",
+   "medio": "Sitio Andino",
+   "titulo": "Un combo histórico de rock argento",
+   "autor": "Eugenia Cano",
+   "url": "https://www.sitioandino.com.ar/n/57918-un-combo-historico-de-rock-argento"
+  },
+  {
+   "fecha": "2021-09-16",
+   "medio": "Ciudadano News (Cultura)",
+   "titulo": "Triángulo: el nuevo ritual rítmico antiviral de Marcelo Zoloa",
+   "autor": "Carlos Fernández Giménez",
+   "url": "https://ciudadano.news/cultura/triangulo-nuevo-ritual-ritmico-antiviral-marcelo-zoloa-n45399"
+  },
+  {
+   "fecha": "2024-04-05",
+   "medio": "Tal Como Soy",
+   "titulo": "Daniel Tango Derimais & Blues Combo lanzó su nuevo EP «Ya no te extraño!»",
+   "autor": "Sinda Miranda",
+   "url": "https://talcomosoy.com.ar/index.php/daniel-tango-derimais-blues-combo-lanzo-su-nuevo-ep-ya-no-te-extrano/"
+  }
+ ],
+ "recortes": [
+  {
+   "img": {
+    "w": 1202,
+    "h": 1371,
+    "webp": [
+     [
+      "assets/img/r-homenajepappolosandes-480.webp",
+      480
+     ],
+     [
+      "assets/img/r-homenajepappolosandes-960.webp",
+      960
+     ],
+     [
+      "assets/img/r-homenajepappolosandes-1202.webp",
+      1202
+     ]
+    ],
+    "jpg": "assets/img/r-homenajepappolosandes-960.jpg"
+   },
+   "medio": "Los Andes",
+   "anio": "s/f",
+   "titulo": "Homenaje a Pappo en el Café Soul"
+  },
+  {
+   "img": {
+    "w": 1264,
+    "h": 720,
+    "webp": [
+     [
+      "assets/img/r-homenajepappouno-480.webp",
+      480
+     ],
+     [
+      "assets/img/r-homenajepappouno-960.webp",
+      960
+     ],
+     [
+      "assets/img/r-homenajepappouno-1264.webp",
+      1264
+     ]
+    ],
+    "jpg": "assets/img/r-homenajepappouno-960.jpg"
+   },
+   "medio": "Diario UNO",
+   "anio": "s/f",
+   "titulo": "Las bandas locales recuerdan a Pappo"
+  },
+  {
+   "img": {
+    "w": 830,
+    "h": 1417,
+    "webp": [
+     [
+      "assets/img/r-tangotributosrv-losandes-2000-480.webp",
+      480
+     ],
+     [
+      "assets/img/r-tangotributosrv-losandes-2000-830.webp",
+      830
+     ]
+    ],
+    "jpg": "assets/img/r-tangotributosrv-losandes-2000-830.jpg"
+   },
+   "medio": "Los Andes",
+   "anio": "2000",
+   "titulo": "Tributo a Stevie Ray Vaughan"
+  },
+  {
+   "img": {
+    "w": 787,
+    "h": 723,
+    "webp": [
+     [
+      "assets/img/r-tributo-srv-2004-los-andes-480.webp",
+      480
+     ],
+     [
+      "assets/img/r-tributo-srv-2004-los-andes-787.webp",
+      787
+     ]
+    ],
+    "jpg": "assets/img/r-tributo-srv-2004-los-andes-787.jpg"
+   },
+   "medio": "Los Andes (suplemento Escenario)",
+   "anio": "2004",
+   "titulo": "Tributo blusero a Stevie Ray Vaughan"
+  },
+  {
+   "img": {
+    "w": 591,
+    "h": 1365,
+    "webp": [
+     [
+      "assets/img/r-bluesfestival2004-los-andes-b-480.webp",
+      480
+     ],
+     [
+      "assets/img/r-bluesfestival2004-los-andes-b-591.webp",
+      591
+     ]
+    ],
+    "jpg": "assets/img/r-bluesfestival2004-los-andes-b-591.jpg"
+   },
+   "medio": "Los Andes",
+   "anio": "2004",
+   "titulo": "El festival del blues, cada año más grande"
+  },
+  {
+   "img": {
+    "w": 1600,
+    "h": 478,
+    "webp": [
+     [
+      "assets/img/r-blues-combo-los-andes-480.webp",
+      480
+     ],
+     [
+      "assets/img/r-blues-combo-los-andes-960.webp",
+      960
+     ],
+     [
+      "assets/img/r-blues-combo-los-andes-1600.webp",
+      1600
+     ]
+    ],
+    "jpg": "assets/img/r-blues-combo-los-andes-960.jpg"
+   },
+   "medio": "Los Andes",
+   "anio": "s/f",
+   "titulo": "Noche de blues de autor"
+  },
+  {
+   "img": {
+    "w": 818,
+    "h": 1599,
+    "webp": [
+     [
+      "assets/img/r-blues-combo-uno-480.webp",
+      480
+     ],
+     [
+      "assets/img/r-blues-combo-uno-818.webp",
+      818
+     ]
+    ],
+    "jpg": "assets/img/r-blues-combo-uno-818.jpg"
+   },
+   "medio": "Diario UNO",
+   "anio": "s/f",
+   "titulo": "Nuevos temas para la Blues Combo, en el Soul"
+  },
+  {
+   "img": {
+    "w": 945,
+    "h": 987,
+    "webp": [
+     [
+      "assets/img/r-blues-combo-uno-2-480.webp",
+      480
+     ],
+     [
+      "assets/img/r-blues-combo-uno-2-945.webp",
+      945
+     ]
+    ],
+    "jpg": "assets/img/r-blues-combo-uno-2-945.jpg"
+   },
+   "medio": "Diario UNO",
+   "anio": "s/f",
+   "titulo": "Combo de blues en el Soul"
+  },
+  {
+   "img": {
+    "w": 1181,
+    "h": 1183,
+    "webp": [
+     [
+      "assets/img/r-blues-combo-el-sol-480.webp",
+      480
+     ],
+     [
+      "assets/img/r-blues-combo-el-sol-960.webp",
+      960
+     ],
+     [
+      "assets/img/r-blues-combo-el-sol-1181.webp",
+      1181
+     ]
+    ],
+    "jpg": "assets/img/r-blues-combo-el-sol-960.jpg"
+   },
+   "medio": "El Sol",
+   "anio": "s/f",
+   "titulo": "Un género apto para todos"
+  },
+  {
+   "img": {
+    "w": 900,
+    "h": 1395,
+    "webp": [
+     [
+      "assets/img/r-imagen-007-480.webp",
+      480
+     ],
+     [
+      "assets/img/r-imagen-007-900.webp",
+      900
+     ]
+    ],
+    "jpg": "assets/img/r-imagen-007-900.jpg"
+   },
+   "medio": "Recorte del archivo del blog",
+   "anio": "s/f",
+   "titulo": "Un combo para exigentes"
+  },
+  {
+   "img": {
+    "w": 900,
+    "h": 537,
+    "webp": [
+     [
+      "assets/img/r-imagen-010-480.webp",
+      480
+     ],
+     [
+      "assets/img/r-imagen-010-900.webp",
+      900
+     ]
+    ],
+    "jpg": "assets/img/r-imagen-010-900.jpg"
+   },
+   "medio": "Recorte del archivo del blog",
+   "anio": "s/f",
+   "titulo": "El blues tendrá su fiesta grande en El Bermejo"
+  }
+ ]
+}

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gorfelredentor.github.io/TangoDerimaisBlues.com/sitemap.xml

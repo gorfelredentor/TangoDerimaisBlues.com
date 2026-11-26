@@ -1,0 +1,110 @@
+[
+ {
+  "id": "bc2009",
+  "titulo": "Blues Combo",
+  "anio": "2009",
+  "tipo": "Álbum",
+  "tapa": null,
+  "estado": "Primer disco de la banda. Trece temas: diez propios y tres versiones.",
+  "temas": [
+   {
+    "n": "",
+    "t": "Jugo de tomate",
+    "nota": "versión · Javier Martínez (Manal)"
+   },
+   {
+    "n": "",
+    "t": "The Creepers Return",
+    "nota": "versión · Aaron Willis (Little Sonny)"
+   },
+   {
+    "n": "",
+    "t": "No puedo darte más que blues",
+    "nota": "versión · Pajarito Zaguri"
+   }
+  ],
+  "nota": "El listado completo de los diez temas propios no figura en ninguna fuente pública.",
+  "links": {},
+  "fuente": "La Nueva, 16/4/2010"
+ },
+ {
+  "id": "sintiempo",
+  "titulo": "Sin tiempo ni lugar",
+  "anio": "2012",
+  "tipo": "Álbum",
+  "tapa": null,
+  "estado": "Segundo trabajo discográfico, ya presentado en vivo en 2012.",
+  "temas": [],
+  "nota": "Según Sitio Andino (9/11/2012). Sin tapa ni listado de temas disponibles.",
+  "links": {},
+  "fuente": "Sitio Andino, 9/11/2012"
+ },
+ {
+  "id": "ep2024",
+  "titulo": "Ya no te extraño",
+  "anio": "2024",
+  "tipo": "EP",
+  "tapa": {
+   "w": 1200,
+   "h": 1200,
+   "webp": [
+    [
+     "assets/img/tapa-ya-no-te-extrano-480.webp",
+     480
+    ],
+    [
+     "assets/img/tapa-ya-no-te-extrano-960.webp",
+     960
+    ],
+    [
+     "assets/img/tapa-ya-no-te-extrano-1200.webp",
+     1200
+    ]
+   ],
+   "jpg": "assets/img/tapa-ya-no-te-extrano-960.jpg"
+  },
+  "estado": "Publicado el 24 de marzo de 2024. Seis temas, unos 18 minutos.",
+  "temas": [
+   {
+    "n": 1,
+    "t": "Quemando metales",
+    "d": "2:22"
+   },
+   {
+    "n": 2,
+    "t": "Ya no te extraño",
+    "d": "2:47"
+   },
+   {
+    "n": 3,
+    "t": "Todavía tengo más",
+    "d": "2:44"
+   },
+   {
+    "n": 4,
+    "t": "En tu corazón",
+    "d": "4:11"
+   },
+   {
+    "n": 5,
+    "t": "Sueltate",
+    "d": "3:10"
+   },
+   {
+    "n": 6,
+    "t": "No pibe",
+    "d": "3:17",
+    "nota": "versión del tema de Manal"
+   }
+  ],
+  "musicos": "Tango Derimais (voz y guitarra), Gastón Panelo (batería), Rodrigo Iglesias (bajo)",
+  "nota": "Como Daniel Tango Derimais & Blues Combo.",
+  "links": {
+   "Apple Music": "https://music.apple.com/ar/album/ya-no-te-extra%C3%B1o-ep/1737644065",
+   "Deezer": "https://www.deezer.com/album/564296662",
+   "Amazon Music": "https://www.amazon.com/dp/B0CYXVHWG3",
+   "YouTube": "https://www.youtube.com/@TangoDerimaisBluesCombo"
+  },
+  "fuente": "Apple Music / Deezer"
+ }
+]

@@ -1,0 +1,117 @@
+[
+ {
+  "img": {
+   "w": 720,
+   "h": 480,
+   "webp": [
+    [
+     "assets/img/g-bluescombo2-480.webp",
+     480
+    ],
+    [
+     "assets/img/g-bluescombo2-720.webp",
+     720
+    ]
+   ],
+   "jpg": "assets/img/g-bluescombo2-720.jpg"
+  },
+  "cat": "Bandas",
+  "desc": "Blues Combo, foto promocional en blanco y negro",
+  "anio": "2007",
+  "lugar": "Mendoza",
+  "credito": "Archivo Blues Combo (blog oficial)",
+  "permiso": "propio de la banda; confirmar con Tango"
+ },
+ {
+  "img": {
+   "w": 886,
+   "h": 886,
+   "webp": [
+    [
+     "assets/img/g-para-diario-02-480.webp",
+     480
+    ],
+    [
+     "assets/img/g-para-diario-02-886.webp",
+     886
+    ]
+   ],
+   "jpg": "assets/img/g-para-diario-02-886.jpg"
+  },
+  "cat": "Retratos",
+  "desc": "Tango con la guitarra, foto de promoción para diario",
+  "anio": "2007",
+  "lugar": "Mendoza",
+  "credito": "Archivo Blues Combo (blog oficial)",
+  "permiso": "propio de la banda; confirmar con Tango"
+ },
+ {
+  "img": {
+   "w": 1067,
+   "h": 1600,
+   "webp": [
+    [
+     "assets/img/g-blues2-480.webp",
+     480
+    ],
+    [
+     "assets/img/g-blues2-960.webp",
+     960
+    ],
+    [
+     "assets/img/g-blues2-1067.webp",
+     1067
+    ]
+   ],
+   "jpg": "assets/img/g-blues2-960.jpg"
+  },
+  "cat": "En vivo",
+  "desc": "Blues Combo en el Soul Café",
+  "anio": "2007",
+  "lugar": "Mendoza",
+  "credito": "Archivo Blues Combo (blog oficial)",
+  "permiso": "propio de la banda; confirmar con Tango"
+ },
+ {
+  "img": {
+   "w": 476,
+   "h": 700,
+   "webp": [
+    [
+     "assets/img/g-nave-2012-1-476.webp",
+     476
+    ]
+   ],
+   "jpg": "assets/img/g-nave-2012-1-476.jpg"
+  },
+  "cat": "En vivo",
+  "desc": "Escenario de la Nave Cultural, 10 años de Blues Combo",
+  "anio": "2012",
+  "lugar": "Nave Cultural, Mendoza",
+  "credito": "Marcelo Ramos / Sitio Andino",
+  "permiso": "pedir permiso a Sitio Andino y al autor"
+ },
+ {
+  "img": {
+   "w": 790,
+   "h": 535,
+   "webp": [
+    [
+     "assets/img/g-nave-2012-2-480.webp",
+     480
+    ],
+    [
+     "assets/img/g-nave-2012-2-790.webp",
+     790
+    ]
+   ],
+   "jpg": "assets/img/g-nave-2012-2-790.jpg"
+  },
+  "cat": "En vivo",
+  "desc": "Dos guitarristas en la Nave Cultural, festejo de los 10 años",
+  "anio": "2012",
+  "lugar": "Nave Cultural, Mendoza",
+  "credito": "Sitio Andino (autor no declarado)",
+  "permiso": "pedir permiso a Sitio Andino y al autor"
+ }
+]

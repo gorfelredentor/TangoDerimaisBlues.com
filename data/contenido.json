@@ -1,0 +1,85 @@
+{
+  "bio_modo": "tercera",
+  "bio": {
+    "tercera": [
+      "Daniel “Tango” Derimais toca el blues como quien enciende una luz en un cuarto grande: sin apuro, sin adornos y con la nota justa. Es guitarrista, cantante, compositor y gestor de festivales, y desde hace más de dos décadas es una de las caras de la escena de blues de Mendoza.",
+      "Según La Nueva de Bahía Blanca, se crió en esa ciudad. Según su propia biografía, empezó con la guitarra clásica a los ocho años, tuvo su primera eléctrica a los doce y a los diecisiete debutó como profesional con Tía Molly. Esa misma edad armó Mamma Blues, su primera banda. Después vinieron Soul to Soul, un tributo a Stevie Ray Vaughan, y La Buenísima Blues Band.",
+      "En 2003 (algunas fuentes dicen 2002) fundó Blues Combo. Con ella tocó en teatros y bares de Mendoza, en festivales de blues y en las zapadas de los miércoles en el Soul Café, que sirvieron de semillero para otros músicos. Según los recortes que la banda conserva, en 2004 el Diario UNO le dio el Premio Escenario a la mejor banda de jazz y blues.",
+      "Fue guitarrista de Pajarito Zaguri y de la banda que acompañó a Luis Robinson en Mendoza. El 8 de noviembre de 2012 celebró los diez años de Blues Combo en la Nave Cultural, con Alejandro Medina, Claudio Gabis, Black Amaya y Luis Robinson en el escenario; ese show quedó registrado en varios videos y uno de ellos supera las 16 mil reproducciones.",
+      "Hoy sigue con la banda que graba y toca con Gastón Panelo y Rodrigo Iglesias. En 2024 publicó el EP “Ya no te extraño”, seis temas de blues crudo, directo y con humor, entre propios y una versión de Manal."
+    ],
+    "primera": [
+      "Toco el blues como quien enciende una luz en un cuarto grande: sin apuro, sin adornos y con la nota justa. Soy guitarrista, cantante, compositor y gestor de festivales, y hace más de veinte años que ando por la escena de blues de Mendoza.",
+      "Me crié en Bahía Blanca. Empecé con la guitarra clásica a los ocho años, tuve mi primera eléctrica a los doce y a los diecisiete debuté como profesional con Tía Molly. Esa misma edad armé Mamma Blues, mi primera banda. Después vinieron Soul to Soul, un tributo a Stevie Ray Vaughan, y La Buenísima Blues Band.",
+      "En 2003 fundé Blues Combo. Con ella toqué en teatros y bares de Mendoza, en festivales de blues y en las zapadas de los miércoles en el Soul Café. En 2004 el Diario UNO nos dio el Premio Escenario a la mejor banda de jazz y blues.",
+      "Fui guitarrista de Pajarito Zaguri y de la banda que acompañó a Luis Robinson en Mendoza. El 8 de noviembre de 2012 festejamos los diez años de Blues Combo en la Nave Cultural, con Alejandro Medina, Claudio Gabis, Black Amaya y Luis Robinson.",
+      "Hoy sigo con Gastón Panelo y Rodrigo Iglesias. En 2024 publicamos el EP “Ya no te extraño”, seis temas de blues crudo, directo y con humor."
+    ]
+  },
+  "filosofia": [
+    "“No tenemos más que blues para dar”, dijo en una nota reproducida en el blog de la banda. En entrevistas explicó que no se considera un virtuoso: para él, en el blues una nota bien puesta dice más que la velocidad."
+  ],
+  "influencias_intro": "Los nombres del blues y el rock de raíz que atraviesan su música.",
+  "influencias": [
+    {"n": "Robert Johnson", "t": "El bluesman del Delta del Mississippi cuya leyenda fundó medio siglo de mitología del género."},
+    {"n": "Elmore James", "t": "Maestro de la guitarra slide eléctrica, de la que Tango también se vale."},
+    {"n": "Muddy Waters", "t": "Llevó el blues del Delta a Chicago y lo electrificó."},
+    {"n": "John Lee Hooker", "t": "El boogie hipnótico, de un solo acorde y mucha sombra."},
+    {"n": "B.B. King", "t": "Una sola nota, con vibrato propio. Tango le dedicó un homenaje en el Teatro Mendoza."},
+    {"n": "Chuck Berry", "t": "El puente entre el blues y el rock and roll."},
+    {"n": "Willie Dixon", "t": "Bajista y compositor de Chess Records: escribió buena parte del repertorio del blues de Chicago."},
+    {"n": "Little Richard", "t": "Rock and roll de raíz: piano, grito y velocidad."},
+    {"n": "Stevie Ray Vaughan", "t": "El blues eléctrico de Texas. Tango lideró Soul to Soul, un tributo a SRV."},
+    {"n": "Pappo", "t": "El gran bluesman argentino. La banda le rindió homenajes en el Café Soul."},
+    {"n": "Manal", "t": "El blues argentino de fines de los sesenta. Tango toca “No pibe” y “Jugo de tomate”."},
+    {"n": "Pajarito Zaguri", "t": "Pionero del rock nacional. Tango fue su guitarrista y tomó de él el lema “no puedo darte más que blues”."},
+    {"n": "Luis Robinson", "t": "Armonicista de Pappo’s Blues. Tango lo acompañó como guitarrista en Mendoza."}
+  ],
+  "blues_combo": {
+    "intro": [
+      "Blues Combo nace en Mendoza en 2003, según el blog y la ficha de BalconyTV (los diez años se festejaron en 2012, de modo que algunas fuentes hablan de 2002). Toca blues clásico y purista: rhythm & blues, boogie, shuffle y rock and roll de raíz, con temas propios y versiones de Manal, Pappo, Little Sonny y Pajarito Zaguri.",
+      "Alrededor de Tango pasaron muchos músicos. El piano de Leo Costa aparece como el más estable en las fuentes."
+    ],
+    "formaciones": [
+      {"epoca": "Los comienzos (2003)", "gente": "Según la ficha de BalconyTV: Cacho Pugliese (batería), Chiquito Gonzales (bajo), Tango (guitarra) y Cuchi Pérez (voz). El blog de la banda menciona también a Zelmira Arias.", "fuente": "BalconyTV, 2018 · Blog de la banda"},
+      {"epoca": "Años de teatro y festivales", "gente": "Según el blog: Tango (guitarra), Luis Cotiquelli (bajo), Freddy Nogueira (batería) y Leo Costa (piano). Por la prensa de la época, también Gerardo Lucero (bajo), Gastón Panello (batería), Chicho Preccio (saxos) y Hernán Dadiván como invitado.", "fuente": "Blog de la banda · Los Andes (reproducido)"},
+      {"epoca": "2012", "gente": "Tango (guitarra y voz), Rodrigo “Yuyo” Iglesias (bajo), Leo Domene (batería) y Marcelo López (piano invitado).", "fuente": "Gobierno de Mendoza, 30/8/2012"},
+      {"epoca": "Hoy", "gente": "Tango (voz y guitarra), Gastón Panelo (batería) y Rodrigo Iglesias (bajo).", "fuente": "Canal oficial de YouTube, 2024"}
+    ]
+  },
+  "escenarios": [
+    {"n": "Soul Café", "l": "Mendoza", "a": "2011", "t": "Zapadas de blues los miércoles, con entrada libre (Pedro Molina 221)."},
+    {"n": "Teatro Quintanilla", "l": "Mendoza", "a": "", "t": "Registrado en el blog de la banda."},
+    {"n": "Teatro Mendoza", "l": "Mendoza", "a": "", "t": "Homenaje a B.B. King, con “Sweet Little Angel” (video de 2006)."},
+    {"n": "Sala Luis Politti", "l": "Mendoza", "a": "", "t": "Registrado en el blog de la banda."},
+    {"n": "Teatro del barrio Bombal", "l": "Mendoza", "a": "", "t": "Mendo Blues Fest, con De la Calle Blues y Black Cat Bone."},
+    {"n": "Cacano Bar", "l": "Chacras de Coria, Mendoza", "a": "", "t": "Con Luis Robinson, según una nota de Los Andes reproducida en el blog."},
+    {"n": "Plaza Independencia", "l": "Mendoza", "a": "2009", "t": "Según un video de 2009 subido por un espectador."},
+    {"n": "Teatro Gabriela Mistral", "l": "Mendoza", "a": "2012", "t": "MendoRock 2012, el 5 de febrero."},
+    {"n": "Teatro Independencia", "l": "Mendoza", "a": "2012", "t": "Con Luis Robinson, el 30 de agosto de 2012."},
+    {"n": "Nave Cultural", "l": "Mendoza", "a": "2012", "t": "Los 10 años de Blues Combo, el 8 de noviembre de 2012."},
+    {"n": "El Bermejo (La Lagunita)", "l": "Mendoza", "a": "", "t": "Festival de blues, según un recorte del archivo de la banda."},
+    {"n": "El Peladero", "l": "Bahía Blanca", "a": "2010", "t": "Gira como solista junto a la banda Extrapola, abril de 2010."},
+    {"n": "Cine Teatro Monumental", "l": "General Conesa, Río Negro", "a": "2011", "t": "Noche de Blues y Rock & Roll, 2 de septiembre de 2011."}
+  ],
+  "compartio": [
+    "Alejandro Medina", "Claudio Gabis", "Black Amaya", "Pajarito Zaguri", "Moris", "David Lebón", "Luis Robinson",
+    "Ricardo Tapia", "Felipe Staiti", "Morcy Requena", "Roberto Fiat", "Vitico", "Lito Vitale", "Fabiana Cantilo",
+    "Jorge Pinchevsky", "Mario Matar", "José Luis Barba", "Santiago Feliú"
+  ],
+  "compartio_nota": "Según su biografía en el blog de la banda y la prensa de 2012.",
+  "proximas": [],
+  "novedades": [],
+  "contacto": {"email": "", "whatsapp": "", "nota": "Los datos de contacto para shows se publicarán pronto."},
+  "redes": [
+    {"n": "YouTube", "u": "https://www.youtube.com/@TangoDerimaisBluesCombo"},
+    {"n": "SoundCloud", "u": "https://soundcloud.com/daniel-tango-derimais"},
+    {"n": "Apple Music", "u": "https://music.apple.com/ar/artist/daniel-tango-derimais-blues-combo/1737643973"},
+    {"n": "Deezer", "u": "https://www.deezer.com/artist/259409992"},
+    {"n": "Blog histórico", "u": "http://bluescombo.blogspot.com/"}
+  ],
+  "goatcounter": "",
+  "spotify_album_id": "",
+  "musica_fondo": "",
+  "musica_soundcloud": "https://soundcloud.com/daniel-tango-derimais/buenos-aires-shuffle"
+}

@@ -1,0 +1,9 @@
+Música de fondo
+================
+Poné acá un archivo de audio PROPIO de Tango (un tema suyo o una toma instrumental), con permiso suyo.
+Nombres esperados: fondo.mp3 (y opcional fondo.ogg). Recomendado: 128-160 kbps.
+Convertir con ffmpeg:
+  ffmpeg -i original.wav -b:a 160k fondo.mp3
+  ffmpeg -i original.wav -c:a libvorbis -q:a 4 fondo.ogg
+Mientras no exista el archivo, el botón del hero dice "Escuchar el EP" y lleva al reproductor oficial.
+NUNCA subas acá audio bajado de Spotify, Deezer, Apple Music o YouTube.
