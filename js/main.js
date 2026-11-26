@@ -91,13 +91,17 @@ function renderPrensa(p) {
     el('a', { href: n.url, target: '_blank', rel: 'noopener', text: 'Leer la nota original' }))));
 }
 
+const ico = n => el('span', { class: 'ico', 'aria-hidden': 'true', style: `-webkit-mask-image:url(assets/img/icons/${n}.svg);mask-image:url(assets/img/icons/${n}.svg)` });
 function renderContacto(c) {
-  $('#redes').replaceChildren(...c.redes.map(r => el('li', {}, el('a', { class: 'btn', href: r.u, target: '_blank', rel: 'noopener', text: r.n }))));
   const b = c.contacto, caja = $('#booking');
-  if (b.email || b.whatsapp) {
-    caja.replaceChildren(el('p', {}, b.email ? el('a', { class: 'btn sol', href: 'mailto:' + b.email, text: 'Escribir por mail' }) : '',
-      ' ', b.whatsapp ? el('a', { class: 'btn', href: 'https://wa.me/' + b.whatsapp.replace(/\D/g, ''), target: '_blank', rel: 'noopener', text: 'WhatsApp' }) : ''));
-  } else caja.replaceChildren(el('p', { class: 'muted', text: b.nota }));
+  if (b.whatsapp) {
+    const url = `https://wa.me/${b.whatsapp.replace(/\D/g, '')}?text=${encodeURIComponent(b.mensaje || '')}`;
+    caja.replaceChildren(el('div', { class: 'wsp rv in' },
+      el('h3', { text: b.titulo }), el('p', { text: b.texto }),
+      el('a', { class: 'btn-wsp', href: url, target: '_blank', rel: 'noopener', 'aria-label': `Escribir por WhatsApp al ${b.whatsapp_visible}` },
+        ico('whatsapp'), el('span', {}, el('b', { text: 'Escribir por WhatsApp' }), el('small', { text: b.whatsapp_visible })))));
+  } else caja.replaceChildren(el('p', { class: 'muted', text: b.nota || '' }));
+  $('#redes').replaceChildren(...c.redes.map(r => el('li', {}, el('a', { class: 'red', href: r.u, target: '_blank', rel: 'noopener' }, ico(r.i), el('span', { text: r.n })))));
 }
 
 function goatcounter(c) {

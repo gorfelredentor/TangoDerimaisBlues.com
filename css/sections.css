@@ -167,3 +167,16 @@ footer{padding:3rem 0 5rem;border-top:1px solid var(--linea);text-align:center;f
 footer p{margin:.3rem 0}
 footer .firma{font-family:var(--f-mono);font-size:.82rem}
 .visitas{font-family:var(--f-mono);font-size:.8rem;color:var(--hueso-2)}
+
+/* ---- contacto: WhatsApp y redes ---- */
+.ico{display:inline-block;width:1.5rem;height:1.5rem;flex:none;background:currentColor;-webkit-mask-position:center;-webkit-mask-repeat:no-repeat;-webkit-mask-size:contain;mask-position:center;mask-repeat:no-repeat;mask-size:contain}
+.wsp{max-width:34rem;margin:1.6rem auto 0;padding:1.6rem;border:1px solid var(--ambar);border-radius:var(--radio);background:var(--indigo-2);box-shadow:0 0 2rem rgba(232,163,61,.12)}
+.wsp h3{margin-bottom:.4rem}
+.btn-wsp{display:inline-flex;align-items:center;gap:1rem;padding:.9rem 1.6rem;border-radius:999px;background:#25D366;color:#06210f;text-decoration:none;text-align:left;transition:transform .2s,box-shadow .2s}
+.btn-wsp .ico{width:2.2rem;height:2.2rem}
+.btn-wsp b{display:block;font-family:var(--f-mono);font-weight:400;font-size:1rem;letter-spacing:.06em;text-transform:uppercase}
+.btn-wsp small{display:block;font-family:var(--f-mono);font-size:.85rem}
+.btn-wsp:hover{color:#06210f;transform:translateY(-2px);box-shadow:0 8px 24px rgba(37,211,102,.35)}
+.redes-t{margin-top:2.6rem}
+a.red{display:inline-flex;align-items:center;gap:.6rem;padding:.65rem 1.1rem;border:1px solid var(--tweed);border-radius:999px;color:var(--hueso);text-decoration:none;font-family:var(--f-mono);font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;transition:border-color .2s,color .2s,box-shadow .2s}
+a.red:hover{border-color:var(--ambar);color:var(--ambar);box-shadow:var(--brillo)}
